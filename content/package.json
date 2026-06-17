@@ -1,0 +1,12 @@
+{
+  "name": "prestige-backyard-content",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build scripts for Prestige Backyard proposal and estimator documents",
+  "scripts": {
+    "build": "node build_proposal.js"
+  },
+  "dependencies": {
+    "docx": "^8.5.0"
+  }
+}
